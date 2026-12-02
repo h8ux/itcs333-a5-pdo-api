@@ -84,8 +84,6 @@ function validateInput(array $input): array
             $clean['price'] = $price;
         }
     }
-
-    // stock: optional int >= 0 (default 0)
     if (!array_key_exists('stock', $input) || $input['stock'] === null || $input['stock'] === '') {
         $clean['stock'] = 0;
     } else {
